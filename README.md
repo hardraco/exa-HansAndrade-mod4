@@ -28,7 +28,7 @@ Proyecto de API REST desarrollado con Node.js, Express, Sequelize y documentaci�
 Accede a la documentación interactiva en:
 
 - **Swagger UI**: http://localhost:3000/api-docs
-- **Swagger UI Produccion**: https://.onrender.com/api-docs/
+- **Swagger UI Produccion**: https://hans-andrade-surco.onrender.com/api-docs/
 
 ## 📋 Endpoints
 

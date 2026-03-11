@@ -12,7 +12,7 @@ const options = {
     },
     servers: [
       {
-        url: env.db_use_ssl === 'true' ? 'https://.onrender.com/' : 'http://localhost:3000',
+        url: env.db_use_ssl === 'true' ? 'https://hans-andrade-surco.onrender.com/' : 'http://localhost:3000',
       },
     ],
   },
